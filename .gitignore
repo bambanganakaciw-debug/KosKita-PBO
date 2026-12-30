@@ -1,0 +1,16 @@
+# Build & output NetBeans
+build/
+dist/
+nbproject/private/
+
+# Data lokal hasil runtime (otomatis dibuat saat pertama kali run)
+data/
+
+# Folder gambar mentah (foto final sudah ada di src/assets/)
+aset gambar/
+
+# Arsip lokal
+*.zip
+*.log
+.DS_Store
+Thumbs.db
